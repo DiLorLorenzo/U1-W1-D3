@@ -1,0 +1,22 @@
+header {
+  text-align: center;
+}
+main {
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+  color: #252725;
+}
+
+.caption {
+  font-weight: bold;
+}
+
+#testo1 {
+  color: orange;
+  padding: none;
+  margin: 0;
+}
+li {
+  padding: 0.5em;
+}
